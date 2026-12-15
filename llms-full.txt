@@ -1,0 +1,52 @@
+# Nizip Birlik Taksi — ayrıntılı bilgi
+
+> Gaziantep Nizip'te 7/24 çalışan ticari taksi. Sürücü Mehmet Karagöz, plaka 27 T 6526, telefon ve WhatsApp 0541 964 86 16.
+
+## Kimdir?
+Nizip Birlik Taksi, Gaziantep'in Nizip ilçesinde hizmet veren bir taksidir. Direksiyonda Mehmet Karagöz vardır; aradığınızda telefonu sürücünüz açar. Araç açık mavi bir Fiat Egea hatchback'tir; kapısında "Nizip Birlik Taksi" yazısı ve telefon numarası, yanlarında siyah dama şerit, tavanında ışıklı yeşil TAKSİ levhası bulunur. Plakası 27 T 6526'dır.
+
+## İletişim
+- Telefon: 0541 964 86 16 (+905419648616)
+- WhatsApp: 0541 964 86 16 — konum gönderilebilir
+- E-posta: niziptaksi6538@gmail.com
+- Bölge: Nizip, Gaziantep
+- Çalışma saatleri: 7/24, haftanın her günü, bayramlar dahil
+
+## Hizmetler
+### Nizip içi yolculuk
+Çarşı, okul, iş yeri, ev; Nizip'in her mahallesine gece gündüz yolculuk.
+
+### Gece taksisi
+Gece yarısı, sabaha karşı ya da erken saatlerde de çağrı alınır; 7/24 telefon açılır.
+
+### Köy ve ilçe yolculuğu
+Nizip'e bağlı köylere ve yakın ilçelere gidiş-dönüş yolculuk.
+
+### Şehir dışı yolculuk
+Gaziantep merkez ve diğer şehirlere yolculuk; ücret yola çıkmadan telefonda konuşulur.
+
+### Otogar ve havalimanı
+Otogara ve havalimanına bavullu yolculuk; erken uçuş ve gece otobüsleri için önceden ayırtılabilir.
+
+### Hastane ve randevu
+Hastane, doktor ve resmî daire randevularına ulaşım; acil durumlarda gece de.
+
+## Nasıl çağırılır?
+1. 0541 964 86 16'yı arayın ya da WhatsApp'tan yazın.
+2. Nerede olduğunuzu ve nereye gideceğinizi söyleyin; isterseniz WhatsApp'tan konum atın.
+3. 27 T 6526 plakalı açık mavi taksi geldiğinde binin.
+
+## Sık sorulan sorular
+- Gece de taksi bulabilir miyim? Evet, 7/24 çalışılır.
+- Ücret ne kadar? Şehir içinde taksimetre; köy, ilçe ve şehir dışında ücret önceden telefonda konuşulur.
+- Önceden ayırtılabilir mi? Evet, önceden arayıp saat ayarlanabilir.
+- Hangi bölgelere gidiliyor? Nizip'in tüm mahalleleri, köyleri, çevre ilçeler ve isteğe göre şehir dışı.
+
+## Yolcu yorumları
+- Ahmet T. (5/5): Çok hızlı geldiler, şoför güler yüzlü ve nazikti; araç temiz ve konforluydu.
+- Murat K. (5/5): Zamanında gelip güvenle ulaştırdılar; fiyat ve hizmetten memnun kaldım.
+- İlknur P. (5/5): Gece yolculuğumuzda da hızlıca yardımcı oldular; güvenli sürüş.
+
+## Sayfalar
+- Ana sayfa: https://niziptaksi6538-commits.github.io/niziptaksi/
+- Gizlilik politikası ve KVKK: https://niziptaksi6538-commits.github.io/niziptaksi/gizlilik.html

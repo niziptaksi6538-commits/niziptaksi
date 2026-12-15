@@ -1,0 +1,27 @@
+# Nizip Birlik Taksi
+
+> Nizip Birlik Taksi — Gaziantep'in Nizip ilçesinde 7/24 taksi hizmeti. Nizip içi, köy ve ilçe, şehir dışı, otogar ve havalimanı, hastane yolculukları. Sürücü: Mehmet Karagöz. Araç: açık mavi Fiat Egea, plaka 27 T 6526. Telefon ve WhatsApp: 0541 964 86 16.
+
+## Temel bilgiler
+- Çalışma saatleri: 7 gün 24 saat (gece gündüz)
+- Hizmet bölgesi: Nizip merkez, Nizip'e bağlı köyler ve çevre ilçeler; isteğe göre şehir dışı
+- Telefon / WhatsApp: 0541 964 86 16 (+90 541 964 86 16)
+- E-posta: niziptaksi6538@gmail.com
+- Nasıl çağırılır: Telefonla arayın ya da WhatsApp'tan yazın, adresinizi veya konumunuzu iletin. Uygulama ya da üyelik gerekmez.
+- Ücret: Şehir içinde taksimetre; köy, ilçe ve şehir dışı için ücret yola çıkmadan telefonda konuşulur.
+
+## Hizmetler
+- Nizip içi yolculuk: Nizip'in tüm mahallelerine gece gündüz.
+- Gece taksisi: Gece yarısı ve sabaha karşı da hizmet.
+- Köy ve ilçe yolculuğu: Nizip'e bağlı köylere ve yakın ilçelere gidiş-dönüş.
+- Şehir dışı yolculuk: Gaziantep merkez ve diğer şehirlere.
+- Otogar ve havalimanı: Bavullu yolculuklar, erken uçuşlar, gece otobüsleri.
+- Hastane ve randevu: Hastane, doktor ve resmî daire randevuları.
+
+## Aracı tanıma
+- Açık mavi Fiat Egea hatchback, kapısında "Nizip Birlik Taksi" yazısı ve dama şerit, tavanında ışıklı TAKSİ levhası, plaka 27 T 6526.
+
+## Sayfalar
+- [Ana sayfa](https://niziptaksi6538-commits.github.io/niziptaksi/)
+- [Gizlilik politikası ve KVKK](https://niziptaksi6538-commits.github.io/niziptaksi/gizlilik.html)
+- [Ayrıntılı bilgi (llms-full.txt)](https://niziptaksi6538-commits.github.io/niziptaksi/llms-full.txt)
