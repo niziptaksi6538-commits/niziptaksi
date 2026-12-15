@@ -241,6 +241,19 @@ footer a{color:#d5e3ef;text-decoration:none}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+<!-- Google etiketi (GA4 + Google Ads) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GWBH9D6BM"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-4GWBH9D6BM');
+gtag('config','AW-18636309940');
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');
+  if(h.indexOf('tel:')===0){gtag('event','conversion',{'send_to':'AW-18636309940/p6QXCNiv-cwdELSLvrZF','value':1.0,'currency':'TRY'});gtag('event','telefon_tiklama',{'link_url':h});}
+  else if(h.indexOf('wa.me')>-1){gtag('event','conversion',{'send_to':'AW-18636309940/7oK2CNuv-cwdELSLvrZF','value':1.0,'currency':'TRY'});gtag('event','whatsapp_tiklama',{'link_url':h});}
+},true);
+</script>
 </head>
 <body>
 
