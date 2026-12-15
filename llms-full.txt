@@ -48,5 +48,5 @@ Hastane, doktor ve resmî daire randevularına ulaşım; acil durumlarda gece de
 - İlknur P. (5/5): Gece yolculuğumuzda da hızlıca yardımcı oldular; güvenli sürüş.
 
 ## Sayfalar
-- Ana sayfa: https://niziptaksi6538-commits.github.io/niziptaksi/
-- Gizlilik politikası ve KVKK: https://niziptaksi6538-commits.github.io/niziptaksi/gizlilik.html
+- Ana sayfa: https://niziptaksi.net.tr/
+- Gizlilik politikası ve KVKK: https://niziptaksi.net.tr/gizlilik.html

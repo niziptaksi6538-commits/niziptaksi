@@ -16,4 +16,4 @@ User-agent: CCBot
 User-agent: meta-externalagent
 Allow: /
 
-Sitemap: https://niziptaksi6538-commits.github.io/niziptaksi/sitemap.xml
+Sitemap: https://niziptaksi.net.tr/sitemap.xml

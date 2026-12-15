@@ -22,6 +22,6 @@
 - Açık mavi Fiat Egea hatchback, kapısında "Nizip Birlik Taksi" yazısı ve dama şerit, tavanında ışıklı TAKSİ levhası, plaka 27 T 6526.
 
 ## Sayfalar
-- [Ana sayfa](https://niziptaksi6538-commits.github.io/niziptaksi/)
-- [Gizlilik politikası ve KVKK](https://niziptaksi6538-commits.github.io/niziptaksi/gizlilik.html)
-- [Ayrıntılı bilgi (llms-full.txt)](https://niziptaksi6538-commits.github.io/niziptaksi/llms-full.txt)
+- [Ana sayfa](https://niziptaksi.net.tr/)
+- [Gizlilik politikası ve KVKK](https://niziptaksi.net.tr/gizlilik.html)
+- [Ayrıntılı bilgi (llms-full.txt)](https://niziptaksi.net.tr/llms-full.txt)
