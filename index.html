@@ -89,6 +89,7 @@ nav.menu a:hover{opacity:1;color:var(--gok)}
 .u-tel svg{width:18px;height:18px}
 @media(max-width:980px){nav.menu{display:none}}
 @media(max-width:520px){.u-tel span{display:none}.u-tel{padding:12px 13px}}
+@media(max-width:400px){.logo small{display:none}.logo b{font-size:17px}}
 
 /* 1 giriş */
 .giris{position:relative;min-height:min(100svh,940px);display:grid;align-items:end;color:#fff;background:var(--ink);isolation:isolate;padding:130px var(--g) 0}
@@ -110,8 +111,11 @@ nav.menu a:hover{opacity:1;color:var(--gok)}
 .seritler b{display:block;font-size:clamp(24px,2.6vw,34px);font-weight:800;letter-spacing:-.02em;color:#fff}
 .seritler span{font-size:14.5px;color:#a9bbcc}
 @media(max-width:760px){
-  .giris{padding-top:110px}
-  .giris::before{background:linear-gradient(0deg,rgba(10,22,34,.97) 0%,rgba(10,22,34,.85) 55%,rgba(10,22,34,.35) 100%)}
+  header{background:rgba(10,22,34,.96)}
+  .giris{display:block;min-height:0;padding:76px 0 0}
+  .giris>img{position:static;width:100%;height:auto;aspect-ratio:4/3;object-position:30% 50%}
+  .giris::before{display:none}
+  .giris .ic{padding:28px var(--g) 0}
   .seritler{grid-template-columns:repeat(2,minmax(0,1fr))}
   .seritler div:nth-child(3){padding-left:0;border-left:0}
   .seritler div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.14)}
