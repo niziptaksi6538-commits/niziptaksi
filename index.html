@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nizip Birlik Taksi | Nizip Taksi – 0541 964 86 16</title>
+<meta name="description" content="Nizip Birlik Taksi – Mehmet Karagöz. Nizip içi ve çevre yolculuklar için 27 T 6526 plakalı taksi. Hemen arayın: 0541 964 86 16.">
+<meta name="theme-color" content="#1ea7e1">
+<link rel="icon" href="simge.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Nizip Birlik Taksi – 0541 964 86 16">
+<meta property="og:description" content="Nizip'te taksi mi lazım? Arayın, Mehmet Karagöz gelsin.">
+<meta property="og:image" content="foto/kapak.jpg">
+<link rel="preload" as="image" href="foto/birlik-taksi-yan.webp" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TaxiService",
+  "name": "Nizip Birlik Taksi",
+  "description": "Nizip içi ve çevre yolculuklar için taksi hizmeti.",
+  "telephone": "+905419648616",
+  "email": "niziptaksi6538@gmail.com",
+  "image": "foto/birlik-taksi-yan.webp",
+  "areaServed": {"@type": "City", "name": "Nizip"},
+  "address": {"@type": "PostalAddress", "addressLocality": "Nizip", "addressRegion": "Gaziantep", "addressCountry": "TR"},
+  "provider": {"@type": "Person", "name": "Mehmet Karagöz"}
+}
+</script>
+<style>
+:root{
+  --gok:#1ea7e1; --gok-koyu:#0b7fb3; --gok-acik:#e6f6fd;
+  --lacivert:#0c1c33; --lacivert-2:#15294a; --metin:#1c2a3d; --soluk:#5a6b80;
+  --cizgi:#d8e6f0; --beyaz:#fff; --yesil:#25d366;
+  --r:14px; --golge:0 10px 30px rgba(12,28,51,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--metin);background:#f7fbfe;line-height:1.6;font-size:17px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.kap{width:min(1120px,92%);margin-inline:auto}
+.dama{height:14px;background:
+  conic-gradient(var(--lacivert) 25%,transparent 0 50%,var(--lacivert) 0 75%,transparent 0) 0 0/14px 14px}
+.dama.ince{height:10px;background-size:10px 10px}
+
+/* üst */
+.ust{position:sticky;top:0;z-index:20;background:var(--lacivert);color:#fff}
+.ust .kap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.3px}
+.logo b{background:var(--gok);color:var(--lacivert);padding:3px 8px;border-radius:6px;font-size:15px}
+.logo span{font-size:18px}
+.menu{display:flex;gap:22px;list-style:none;font-size:15px}
+.menu a{text-decoration:none;opacity:.85}
+.menu a:hover{opacity:1;color:var(--gok)}
+.ust-tel{background:var(--gok);color:var(--lacivert);text-decoration:none;font-weight:800;padding:9px 16px;border-radius:999px;white-space:nowrap}
+@media(max-width:900px){.menu{display:none}}
+
+/* 1 giriş */
+.giris{background:linear-gradient(160deg,var(--lacivert) 0%,var(--lacivert-2) 55%,#123a63 100%);color:#fff;overflow:hidden}
+.giris .kap{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;padding:64px 0 56px}
+.etiket{display:inline-flex;align-items:center;gap:8px;background:rgba(30,167,225,.16);color:#8fdcff;border:1px solid rgba(30,167,225,.4);padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.giris h1{font-size:clamp(34px,5vw,56px);line-height:1.08;margin:18px 0 14px;letter-spacing:-.5px}
+.giris h1 em{font-style:normal;color:var(--gok)}
+.giris p.ozet{font-size:19px;color:#c9d7e8;max-width:34ch}
+.butonlar{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;padding:15px 24px;border-radius:12px;font-size:18px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-ara{background:var(--gok);color:var(--lacivert)}
+.btn-wa{background:var(--yesil);color:#06381c}
+.btn-cizgi{border:2px solid var(--cizgi);color:var(--lacivert);background:#fff}
+.plaka{display:inline-flex;margin-top:26px;border:3px solid #fff;border-radius:8px;overflow:hidden;font-weight:800;font-size:24px;letter-spacing:2px;background:#fff;color:#111}
+.plaka i{font-style:normal;background:#1d4fb8;color:#fff;font-size:12px;padding:0 6px;display:flex;align-items:flex-end;letter-spacing:0;padding-bottom:4px}
+.plaka span{padding:4px 14px}
+.giris-foto{position:relative}
+.giris-foto img{border-radius:18px;box-shadow:0 30px 60px rgba(0,0,0,.45);aspect-ratio:4/3;object-fit:cover;width:100%}
+.giris-foto .rozet{position:absolute;left:-14px;bottom:22px;background:#fff;color:var(--lacivert);padding:12px 16px;border-radius:12px;box-shadow:var(--golge);font-weight:700;font-size:15px}
+.giris-foto .rozet small{display:block;color:var(--soluk);font-weight:500;font-size:13px}
+@media(max-width:900px){.giris .kap{grid-template-columns:1fr;padding:40px 0}.giris-foto{order:-1}.giris-foto .rozet{left:10px}}
+
+/* genel bölüm */
+section.bolum{padding:80px 0}
+.bas{max-width:640px;margin-bottom:40px}
+.bas .no{font-weight:800;color:var(--gok-koyu);font-size:14px;letter-spacing:1.5px;text-transform:uppercase}
+.bas h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;color:var(--lacivert);margin:6px 0 10px;letter-spacing:-.3px}
+.bas p{color:var(--soluk)}
+.beyaz{background:#fff}
+
+/* 2 hizmetler */
+.kartlar{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.kart{background:#fff;border:1px solid var(--cizgi);border-radius:var(--r);padding:26px;position:relative;overflow:hidden}
+.kart::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--gok)}
+.kart .ikon{width:48px;height:48px;border-radius:12px;background:var(--gok-acik);display:grid;place-items:center;margin-bottom:14px}
+.kart .ikon svg{width:26px;height:26px;stroke:var(--gok-koyu)}
+.kart h3{font-size:20px;color:var(--lacivert);margin-bottom:6px}
+.kart p{color:var(--soluk);font-size:16px}
+@media(max-width:900px){.kartlar{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.kartlar{grid-template-columns:1fr}}
+
+/* 3 araç */
+.arac{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.arac img{border-radius:18px;box-shadow:var(--golge);aspect-ratio:3/4;object-fit:cover;width:100%;max-height:560px}
+.ozellik{list-style:none;display:grid;gap:14px;margin-top:8px}
+.ozellik li{display:flex;gap:14px;align-items:flex-start;background:var(--gok-acik);border-radius:12px;padding:14px 16px}
+.ozellik li b{display:block;color:var(--lacivert)}
+.ozellik li span{color:var(--soluk);font-size:15px}
+.tik{flex:none;width:28px;height:28px;border-radius:50%;background:var(--gok);display:grid;place-items:center;color:var(--lacivert);font-weight:900}
+@media(max-width:900px){.arac{grid-template-columns:1fr}.arac img{max-height:420px}}
+
+/* 4 nasıl */
+.nasil{background:var(--lacivert);color:#fff}
+.nasil .bas h2{color:#fff}.nasil .bas p{color:#b8c8dc}.nasil .bas .no{color:var(--gok)}
+.adimlar{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:a}
+.adim{background:var(--lacivert-2);border:1px solid rgba(255,255,255,.08);border-radius:var(--r);padding:28px;counter-increment:a}
+.adim::before{content:counter(a);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--gok);color:var(--lacivert);font-weight:900;font-size:22px;margin-bottom:16px}
+.adim h3{font-size:20px;margin-bottom:6px}
+.adim p{color:#b8c8dc;font-size:16px}
+.nasil .ortala{text-align:center;margin-top:36px}
+@media(max-width:800px){.adimlar{grid-template-columns:1fr}}
+
+/* 5 galeri */
+.galeri{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.galeri figure{border-radius:12px;overflow:hidden;background:#dfe9f1;cursor:zoom-in}
+.galeri figure.genis{grid-column:span 2;grid-row:span 2}
+.galeri img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;transition:transform .3s}
+.galeri figure.genis img{aspect-ratio:auto}
+.galeri figure:hover img{transform:scale(1.04)}
+@media(max-width:800px){.galeri{grid-template-columns:1fr 1fr}.galeri figure.genis{grid-column:span 2;grid-row:auto}.galeri figure.genis img{aspect-ratio:4/3}}
+.buyuk{position:fixed;inset:0;background:rgba(5,12,24,.92);display:none;place-items:center;z-index:50;padding:20px}
+.buyuk.acik{display:grid}
+.buyuk img{max-height:90vh;max-width:95vw;border-radius:10px}
+.buyuk button{position:absolute;top:16px;right:20px;background:none;border:0;color:#fff;font-size:40px;cursor:pointer;line-height:1}
+
+
+/* yorumlar */
+.galeri-not{color:var(--soluk);margin-bottom:14px;font-size:15px}
+.yorumlar{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.yorum{background:#fff;border:1px solid var(--cizgi);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:14px;box-shadow:0 4px 14px rgba(12,28,51,.05)}
+.yildiz{color:#f5b301;font-size:20px;letter-spacing:2px}
+.yorum blockquote{color:var(--metin);flex:1}
+.yorum figcaption{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--lacivert)}
+.bas-harf{width:38px;height:38px;border-radius:50%;background:var(--gok);color:var(--lacivert);display:grid;place-items:center;font-weight:900}
+@media(max-width:900px){.yorumlar{grid-template-columns:1fr}}
+
+/* 6 sss */
+.sss{max-width:820px}
+.sss details{background:#fff;border:1px solid var(--cizgi);border-radius:12px;margin-bottom:12px}
+.sss summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:700;color:var(--lacivert);display:flex;justify-content:space-between;gap:16px}
+.sss summary::-webkit-details-marker{display:none}
+.sss summary::after{content:"+";color:var(--gok-koyu);font-size:24px;line-height:1}
+.sss details[open] summary::after{content:"−"}
+.sss details p{padding:0 22px 18px;color:var(--soluk)}
+
+/* 7 iletişim */
+.iletisim{display:grid;grid-template-columns:1.1fr 1fr;gap:28px}
+.kutu{background:#fff;border:1px solid var(--cizgi);border-radius:18px;padding:30px}
+.kutu h3{color:var(--lacivert);font-size:22px;margin-bottom:16px}
+.satir{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px dashed var(--cizgi)}
+.satir:last-child{border-bottom:0}
+.satir .ikon{width:44px;height:44px;border-radius:12px;background:var(--gok-acik);display:grid;place-items:center;flex:none}
+.satir .ikon svg{width:22px;height:22px;stroke:var(--gok-koyu)}
+.satir small{display:block;color:var(--soluk);font-size:13px}
+.satir a,.satir strong{font-weight:700;color:var(--lacivert);text-decoration:none;font-size:18px;word-break:break-word}
+.kutu.koyu{background:var(--lacivert);color:#fff;border:0;display:flex;flex-direction:column;justify-content:center}
+.kutu.koyu h3{color:#fff}
+.kutu.koyu p{color:#b8c8dc;margin-bottom:22px}
+.kutu.koyu .btn{justify-content:center;margin-bottom:12px}
+@media(max-width:800px){.iletisim{grid-template-columns:1fr}}
+
+footer{background:#081426;color:#8ea2bb;font-size:14px}
+footer .kap{padding:28px 0 96px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#cfe3f5}
+
+/* sabit alt çubuk (mobil) */
+.alt-cubuk{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px;background:rgba(12,28,51,.96);backdrop-filter:blur(6px)}
+.alt-cubuk a{flex:1;justify-content:center;padding:13px 10px;font-size:17px}
+@media(max-width:800px){.alt-cubuk{display:flex}}
+@media(min-width:801px){footer .kap{padding-bottom:28px}}
+</style>
+</head>
+<body>
+
+<header class="ust">
+  <div class="kap">
+    <a class="logo" href="#giris"><b>TAKSİ</b><span>Nizip Birlik</span></a>
+    <ul class="menu">
+      <li><a href="#hizmetler">Hizmetler</a></li>
+      <li><a href="#arac">Aracımız</a></li>
+      <li><a href="#nasil">Nasıl Çağırılır</a></li>
+      <li><a href="#yorumlar">Yorumlar</a></li>
+      <li><a href="#sss">SSS</a></li>
+      <li><a href="#iletisim">İletişim</a></li>
+    </ul>
+    <a class="ust-tel" href="tel:+905419648616">0541 964 86 16</a>
+  </div>
+</header>
+<div class="dama"></div>
+
+<main>
+<!-- 1. Giriş -->
+<section class="giris" id="giris">
+  <div class="kap">
+    <div>
+      <span class="etiket">📍 Nizip · Gaziantep</span>
+      <h1>Nizip'te taksi mi lazım? <em>Bir telefon yeter.</em></h1>
+      <p class="ozet">Nizip Birlik Taksi'de direksiyonda Mehmet Karagöz var. Arayın, adresinizi söyleyin, kapınıza gelelim.</p>
+      <div class="butonlar">
+        <a class="btn btn-ara" href="tel:+905419648616">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Hemen Ara
+        </a>
+        <a class="btn btn-wa" href="https://wa.me/905419648616?text=Merhaba%2C%20taksi%20istiyorum." rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <div class="plaka" aria-label="Plaka 27 T 6526"><i>TR</i><span>27 T 6526</span></div>
+    </div>
+    <div class="giris-foto">
+      <img src="foto/birlik-taksi-yan.webp" width="1600" height="1204" alt="Nizip Birlik Taksi, 27 T 6526 plakalı açık mavi Fiat Egea taksi yandan görünüm" fetchpriority="high">
+      <div class="rozet">Mehmet Karagöz<small>Nizip Birlik Taksi</small></div>
+    </div>
+  </div>
+</section>
+<div class="dama ince"></div>
+
+<!-- 2. Hizmetler -->
+<section class="bolum" id="hizmetler">
+  <div class="kap">
+    <div class="bas">
+      <div class="no">01 · Hizmetler</div>
+      <h2>Nereye gideceksiniz?</h2>
+      <p>Kısa bir şehir içi yolculuktan çevre köy ve ilçelere kadar, gideceğiniz yeri telefonda söylemeniz yeterli.</p>
+    </div>
+    <div class="kartlar">
+      <div class="kart">
+        <div class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></div>
+        <h3>Nizip içi yolculuk</h3>
+        <p>Çarşı, hastane, okul, iş yeri ya da eviniz; Nizip'in her mahallesine.</p>
+      </div>
+      <div class="kart">
+        <div class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <h3>Köy ve çevre yolculuğu</h3>
+        <p>Nizip'e bağlı köylere ve yakın ilçelere gidiş-dönüş yolculuklar.</p>
+      </div>
+      <div class="kart">
+        <div class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h16M6 17l1.5-6h9L18 17M8 11l1-3h6l1 3"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></svg></div>
+        <h3>Şehir dışı yolculuk</h3>
+        <p>Gaziantep merkez ve diğer şehirlere gidiş; ücreti yola çıkmadan telefonda konuşalım.</p>
+      </div>
+      <div class="kart">
+        <div class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h3l2-5h10l2 5h3M6 12v5h12v-5"/><path d="M9 3v4M15 3v4"/></svg></div>
+        <h3>Otogar ve havalimanı</h3>
+        <p>Otogara ya da havalimanına bavullarınızla rahatça ulaşın.</p>
+      </div>
+      <div class="kart">
+        <div class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C6 17 3 13.5 3 9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 9 2.5c0 4-3 7.5-9 11.5z"/></svg></div>
+        <h3>Hastane ve randevu</h3>
+        <p>Hastane, doktor ve resmî daire randevularınıza zamanında gidin.</p>
+      </div>
+      <div class="kart">
+        <div class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div>
+        <h3>Alışveriş ve eşyalı yolculuk</h3>
+        <p>Pazar, market ya da bavullu yolculuklarda bagaj sizin için.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Aracımız -->
+<section class="bolum beyaz" id="arac">
+  <div class="kap arac">
+    <img src="foto/birlik-taksi-capraz.webp" width="900" height="1196" loading="lazy" alt="27 T 6526 plakalı Nizip Birlik Taksi çapraz önden görünüm">
+    <div>
+      <div class="bas">
+        <div class="no">02 · Aracımız</div>
+        <h2>Açık mavi taksiyi gördüğünüzde o biziz</h2>
+        <p>Kapısında "Nizip Birlik Taksi" yazan, tavanında ışıklı TAKSİ levhası olan araç.</p>
+      </div>
+      <ul class="ozellik">
+        <li><span class="tik">✓</span><div><b>Fiat Egea, 5 kapı</b><span>Rahat arka koltuk ve bavullar için bagaj.</span></div></li>
+        <li><span class="tik">✓</span><div><b>Plaka: 27 T 6526</b><span>Bindiğiniz aracı plakasından kolayca tanıyın.</span></div></li>
+        <li><span class="tik">✓</span><div><b>Ticari taksi</b><span>Nizip'te taksi plakası ve levhasıyla çalışan araç.</span></div></li>
+        <li><span class="tik">✓</span><div><b>Sürücü: Mehmet Karagöz</b><span>Aradığınızda telefonu sürücünüz açar.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <div class="kap" id="galeri" style="margin-top:56px">
+    <p class="galeri-not">Fotoğrafa dokunun, büyüsün.</p>
+    <div class="galeri">
+      <figure class="genis"><img src="foto/birlik-taksi-yan.webp" width="1600" height="1204" loading="lazy" alt="Nizip Birlik Taksi yan görünüm, kapıda telefon numarası"></figure>
+      <figure><img src="foto/birlik-taksi-on.webp" width="900" height="1196" loading="lazy" alt="27 T 6526 plakalı taksi önden"></figure>
+      <figure><img src="foto/birlik-taksi-durak.webp" width="900" height="1196" loading="lazy" alt="Nizip'te yol kenarında bekleyen Birlik Taksi"></figure>
+      <figure><img src="foto/birlik-taksi-cadde.webp" width="900" height="1196" loading="lazy" alt="Nizip caddesinde açık mavi taksi"></figure>
+      <figure><img src="foto/birlik-taksi-capraz.webp" width="900" height="1196" loading="lazy" alt="Birlik Taksi çapraz önden"></figure>
+  </div>
+</section>
+
+<!-- 4. Nasıl çağırılır -->
+<section class="bolum nasil" id="nasil">
+  <div class="kap">
+    <div class="bas">
+      <div class="no">03 · Nasıl Çağırılır</div>
+      <h2>Üç adımda yoldasınız</h2>
+      <p>Uygulama indirmeye, üye olmaya gerek yok.</p>
+    </div>
+    <div class="adimlar">
+      <div class="adim"><h3>Arayın ya da yazın</h3><p>0541 964 86 16'yı arayın veya WhatsApp'tan mesaj atın.</p></div>
+      <div class="adim"><h3>Adresinizi söyleyin</h3><p>Nerede olduğunuzu ve nereye gideceğinizi söyleyin; WhatsApp'tan konum da atabilirsiniz.</p></div>
+      <div class="adim"><h3>Taksi kapınızda</h3><p>27 T 6526 plakalı açık mavi taksi geldiğinde binin, yola çıkalım.</p></div>
+    </div>
+    <div class="ortala"><a class="btn btn-ara" href="tel:+905419648616">0541 964 86 16 · Ara</a></div>
+  </div>
+</section>
+
+<!-- 5. Yorumlar -->
+<section class="bolum" id="yorumlar">
+  <div class="kap">
+    <div class="bas">
+      <div class="no">04 · Yorumlar</div>
+      <h2>Yolcularımız ne diyor?</h2>
+    </div>
+    <div class="yorumlar">
+      <figure class="yorum"><div class="yildiz" aria-label="5 yıldız">★★★★★</div><blockquote>Çok hızlı geldiler, şoför oldukça güler yüzlü ve nazikti. Araç temiz ve konforluydu. Nizip'te güvenilir taksi arayanlara tavsiye ederim.</blockquote><figcaption><span class="bas-harf">A</span>Ahmet T.</figcaption></figure>
+      <figure class="yorum"><div class="yildiz" aria-label="5 yıldız">★★★★★</div><blockquote>Zamanında gelip bizi istediğimiz yere güvenle ulaştırdılar. Hem fiyat hem hizmet açısından memnun kaldım. İlgili ve profesyonel bir ekip.</blockquote><figcaption><span class="bas-harf">M</span>Murat K.</figcaption></figure>
+      <figure class="yorum"><div class="yildiz" aria-label="5 yıldız">★★★★★</div><blockquote>Gece yolculuğumuzda da hızlıca yardımcı oldular. Şoförün ilgisi ve güvenli sürüşü için teşekkür ederim. Gönül rahatlığıyla tercih edilebilir.</blockquote><figcaption><span class="bas-harf">İ</span>İlknur P.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 6. SSS -->
+<section class="bolum beyaz" id="sss">
+  <div class="kap">
+    <div class="bas">
+      <div class="no">05 · Sık Sorulanlar</div>
+      <h2>Aklınıza takılanlar</h2>
+    </div>
+    <div class="sss">
+      <details open><summary>Taksiyi nasıl çağırırım?</summary><p>0541 964 86 16 numarasını arayın ya da aynı numaraya WhatsApp'tan yazın. Adresinizi söylemeniz yeterli.</p></details>
+      <details><summary>Ücret ne kadar?</summary><p>Şehir içinde ücret taksimetreye göre alınır. Köy, ilçe ve şehir dışı yolculuklarda ücreti yola çıkmadan önce telefonda konuşabilirsiniz.</p></details>
+      <details><summary>WhatsApp'tan konum atabilir miyim?</summary><p>Evet. Konumunuzu WhatsApp'tan gönderirseniz sizi daha kolay buluruz.</p></details>
+      <details><summary>Önceden taksi ayırtabilir miyim?</summary><p>Erken saatte bir yolculuğunuz ya da randevunuz varsa bir gün önceden arayıp saat ayarlayabilirsiniz.</p></details>
+      <details><summary>Hangi bölgelere gidiyorsunuz?</summary><p>Nizip'in tüm mahallelerine, köylerine ve çevre ilçelere; isteğe göre şehir dışına da gidiyoruz.</p></details>
+      <details><summary>Aracı nasıl tanırım?</summary><p>Açık mavi Fiat Egea, plakası 27 T 6526. Kapısında "Nizip Birlik Taksi" yazar, tavanında ışıklı TAKSİ levhası vardır.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 7. İletişim -->
+<section class="bolum" id="iletisim">
+  <div class="kap">
+    <div class="bas">
+      <div class="no">06 · İletişim</div>
+      <h2>Bize ulaşın</h2>
+    </div>
+    <div class="iletisim">
+      <div class="kutu">
+        <h3>Nizip Birlik Taksi</h3>
+        <div class="satir"><div class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><div><small>Sürücü</small><strong>Mehmet Karagöz</strong></div></div>
+        <div class="satir"><div class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><div><small>Telefon / WhatsApp</small><a href="tel:+905419648616">0541 964 86 16</a></div></div>
+        <div class="satir"><div class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><div><small>E-posta</small><a href="mailto:niziptaksi6538@gmail.com">niziptaksi6538@gmail.com</a></div></div>
+        <div class="satir"><div class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><small>Hizmet bölgesi</small><strong>Nizip, Gaziantep</strong></div></div>
+        <div class="satir"><div class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="2"/><path d="M6 12h.01M10 12h8"/></svg></div><div><small>Plaka</small><strong>27 T 6526</strong></div></div>
+      </div>
+      <div class="kutu koyu">
+        <h3>Taksi mi lazım?</h3>
+        <p>Arayın ya da WhatsApp'tan yazın; adresinizi söyleyin, gelelim.</p>
+        <a class="btn btn-ara" href="tel:+905419648616">Hemen Ara: 0541 964 86 16</a>
+        <a class="btn btn-wa" href="https://wa.me/905419648616?text=Merhaba%2C%20taksi%20istiyorum." rel="noopener">WhatsApp'tan Yaz</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="dama"></div>
+<footer>
+  <div class="kap">
+    <span>© <span id="yil">2026</span> Nizip Birlik Taksi · Mehmet Karagöz · 27 T 6526</span>
+    <span><a href="tel:+905419648616">0541 964 86 16</a> · <a href="mailto:niziptaksi6538@gmail.com">niziptaksi6538@gmail.com</a></span>
+  </div>
+</footer>
+
+<nav class="alt-cubuk" aria-label="Hızlı iletişim">
+  <a class="btn btn-ara" href="tel:+905419648616">📞 Ara</a>
+  <a class="btn btn-wa" href="https://wa.me/905419648616?text=Merhaba%2C%20taksi%20istiyorum." rel="noopener">WhatsApp</a>
+</nav>
+
+<div class="buyuk" id="buyuk" role="dialog" aria-label="Büyük fotoğraf"><button type="button" aria-label="Kapat">×</button><img alt=""></div>
+
+<script>
+document.getElementById('yil').textContent=new Date().getFullYear();
+(function(){
+  var k=document.getElementById('buyuk'),im=k.querySelector('img');
+  document.querySelectorAll('.galeri img').forEach(function(g){
+    g.addEventListener('click',function(){im.src=g.src;im.alt=g.alt;k.classList.add('acik')});
+  });
+  k.addEventListener('click',function(e){if(e.target!==im)k.classList.remove('acik')});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')k.classList.remove('acik')});
+})();
+</script>
+</body>
+</html>
