@@ -120,15 +120,11 @@ section.bolum{padding:80px 0}
 @media(max-width:800px){.adimlar{grid-template-columns:1fr}}
 
 /* 5 galeri */
-.galeri{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.galeri{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .galeri figure{border-radius:12px;overflow:hidden;background:#dfe9f1;cursor:zoom-in}
-.galeri figure.genis{grid-column:span 2;grid-row:span 2}
-.galeri img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;transition:transform .3s}
-.galeri figure.genis img{aspect-ratio:auto}
-.galeri figure.tam{grid-column:1/-1}
-.galeri figure.tam img{aspect-ratio:16/9;object-position:center 20%}
+.galeri img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;transition:transform .3s}
 .galeri figure:hover img{transform:scale(1.04)}
-@media(max-width:800px){.galeri{grid-template-columns:1fr 1fr}.galeri figure.genis{grid-column:span 2;grid-row:auto}.galeri figure.genis img{aspect-ratio:4/3}}
+@media(max-width:800px){.galeri{grid-template-columns:1fr}}
 .buyuk{position:fixed;inset:0;background:rgba(5,12,24,.92);display:none;place-items:center;z-index:50;padding:20px}
 .buyuk.acik{display:grid}
 .buyuk img{max-height:90vh;max-width:95vw;border-radius:10px}
@@ -291,12 +287,10 @@ footer a{color:#cfe3f5}
   <div class="kap" id="galeri" style="margin-top:56px">
     <p class="galeri-not">Fotoğrafa dokunun, büyüsün.</p>
     <div class="galeri">
-      <figure class="genis"><img src="foto/birlik-taksi-yan.webp" width="1600" height="1204" loading="lazy" alt="Nizip Birlik Taksi yan görünüm, kapıda telefon numarası"></figure>
+      <figure><img src="foto/birlik-taksi-aile.webp" width="1446" height="1088" loading="lazy" alt="Aile Nizip Birlik Taksi'ye biniyor"></figure>
+      <figure><img src="foto/birlik-taksi-yan.webp" width="1600" height="1204" loading="lazy" alt="Nizip Birlik Taksi yan görünüm, kapıda telefon numarası"></figure>
       <figure><img src="foto/birlik-taksi-on.webp" width="900" height="1196" loading="lazy" alt="27 T 6526 plakalı taksi önden"></figure>
-      <figure><img src="foto/birlik-taksi-durak.webp" width="900" height="1196" loading="lazy" alt="Nizip'te yol kenarında bekleyen Birlik Taksi"></figure>
-      <figure><img src="foto/birlik-taksi-cadde.webp" width="900" height="1196" loading="lazy" alt="Nizip caddesinde açık mavi taksi"></figure>
-      <figure><img src="foto/birlik-taksi-capraz.webp" width="900" height="1196" loading="lazy" alt="Birlik Taksi çapraz önden"></figure>
-      <figure class="tam"><img src="foto/birlik-taksi-aile.webp" width="1446" height="1088" loading="lazy" alt="Aile Nizip Birlik Taksi'ye biniyor"></figure>
+    </div>
   </div>
 </section>
 
