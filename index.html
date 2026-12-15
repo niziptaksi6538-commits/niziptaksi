@@ -11,8 +11,8 @@
 <meta property="og:locale" content="tr_TR">
 <meta property="og:title" content="Nizip Birlik Taksi – 0541 964 86 16">
 <meta property="og:description" content="Nizip'te taksi mi lazım? Arayın, Mehmet Karagöz gelsin.">
-<meta property="og:image" content="foto/kapak.jpg">
-<link rel="preload" as="image" href="foto/birlik-taksi-yan.webp" fetchpriority="high">
+<meta property="og:image" content="https://niziptaksi6538-commits.github.io/niziptaksi/foto/kapak.jpg">
+<link rel="preload" as="image" href="foto/birlik-taksi-aile.webp" fetchpriority="high">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -21,7 +21,7 @@
   "description": "Nizip içi ve çevre yolculuklar için taksi hizmeti.",
   "telephone": "+905419648616",
   "email": "niziptaksi6538@gmail.com",
-  "image": "foto/birlik-taksi-yan.webp",
+  "image": "foto/birlik-taksi-aile.webp",
   "areaServed": {"@type": "City", "name": "Nizip"},
   "address": {"@type": "PostalAddress", "addressLocality": "Nizip", "addressRegion": "Gaziantep", "addressCountry": "TR"},
   "provider": {"@type": "Person", "name": "Mehmet Karagöz"}
@@ -125,6 +125,8 @@ section.bolum{padding:80px 0}
 .galeri figure.genis{grid-column:span 2;grid-row:span 2}
 .galeri img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;transition:transform .3s}
 .galeri figure.genis img{aspect-ratio:auto}
+.galeri figure.tam{grid-column:1/-1}
+.galeri figure.tam img{aspect-ratio:16/9;object-position:center 20%}
 .galeri figure:hover img{transform:scale(1.04)}
 @media(max-width:800px){.galeri{grid-template-columns:1fr 1fr}.galeri figure.genis{grid-column:span 2;grid-row:auto}.galeri figure.genis img{aspect-ratio:4/3}}
 .buyuk{position:fixed;inset:0;background:rgba(5,12,24,.92);display:none;place-items:center;z-index:50;padding:20px}
@@ -218,7 +220,7 @@ footer a{color:#cfe3f5}
       <div class="plaka" aria-label="Plaka 27 T 6526"><i>TR</i><span>27 T 6526</span></div>
     </div>
     <div class="giris-foto">
-      <img src="foto/birlik-taksi-yan.webp" width="1600" height="1204" alt="Nizip Birlik Taksi, 27 T 6526 plakalı açık mavi Fiat Egea taksi yandan görünüm" fetchpriority="high">
+      <img src="foto/birlik-taksi-aile.webp" width="1446" height="1088" alt="Bir aile çantasıyla Nizip Birlik Taksi'ye biniyor, kapıda 0541 964 86 16 yazıyor" fetchpriority="high">
       <div class="rozet">Mehmet Karagöz<small>Nizip Birlik Taksi</small></div>
     </div>
   </div>
@@ -294,6 +296,7 @@ footer a{color:#cfe3f5}
       <figure><img src="foto/birlik-taksi-durak.webp" width="900" height="1196" loading="lazy" alt="Nizip'te yol kenarında bekleyen Birlik Taksi"></figure>
       <figure><img src="foto/birlik-taksi-cadde.webp" width="900" height="1196" loading="lazy" alt="Nizip caddesinde açık mavi taksi"></figure>
       <figure><img src="foto/birlik-taksi-capraz.webp" width="900" height="1196" loading="lazy" alt="Birlik Taksi çapraz önden"></figure>
+      <figure class="tam"><img src="foto/birlik-taksi-aile.webp" width="1446" height="1088" loading="lazy" alt="Aile Nizip Birlik Taksi'ye biniyor"></figure>
   </div>
 </section>
 
